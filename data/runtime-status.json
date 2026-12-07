@@ -1,9 +1,9 @@
 {
   "domain_id": "ophthalmic-surgery",
   "schema_version": 1,
-  "status": "running",
+  "status": "failed",
   "started_at": "2026-12-07T09:49:03.374461+00:00",
-  "finished_at": null,
+  "finished_at": "2026-12-07T09:59:22.804570+00:00",
   "event": "schedule",
   "first_started_at": "2026-09-16T15:59:47.670583+00:00",
   "last_success": null,
@@ -11,10 +11,104 @@
   "run_id": "47793775192",
   "run_url": "https://github.com/Cindy151629/ophthalmic-surgery-library/actions/runs/47793775192",
   "observed_scheduled_run": "2026-12-07T09:49:03.374461+00:00",
-  "steps": {},
-  "rollback": {
-    "status": "not_checked"
+  "steps": {
+    "started": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "start_saved": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "dependencies": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "recovery": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "update": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "publication_guard": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "tests": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "pages_config": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "upload": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "deployment": {
+      "outcome": "failure",
+      "conclusion": "failure"
+    },
+    "verification": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "pin": {
+      "outcome": "skipped",
+      "conclusion": "skipped"
+    },
+    "recovery_upload": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "rollback": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "rollback_check": {
+      "outcome": "success",
+      "conclusion": "success"
+    }
   },
-  "last_errors": [],
-  "last_counts": {}
+  "rollback": {
+    "available": true,
+    "status": "verified",
+    "commit": "b3827a0fbff73f7b741e889acc48e25212db445e",
+    "data_version": "6eb84da66922ee70f00b7008934f70e9c6df6ae403970d122025c41cd9bba4d7",
+    "verified_at": "2026-12-07T09:59:22.277909+00:00"
+  },
+  "last_errors": [
+    {
+      "source": "EuropePMC-RET",
+      "reason": "source request failed: {\"requested_url\": \"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22vitrectomy%22+OR+TITLE_ABS%3A%22scleral+buckling%22+OR+TITLE_ABS%3A%22pneumatic+retinopexy%22+OR+TITLE_ABS%3A%22macular+hole+surgery%22+OR+TITLE_ABS%3A%22epiretinal+membrane+peeling%22+OR+TITLE_ABS%3A%22submacular+hemorrhage%22+OR+TITLE_ABS%3A%22subretinal+delivery%22+OR+TITLE_ABS%3A%22silicone+oil+removal%22+OR+TITLE_ABS%3A%22proliferative+vitreoretinopathy%22%29%29+AND+%28FIRST_IDATE%3A%5B2026-10-24+TO+2026-12-07%5D+OR+UPDATE_DATE%3A%5B2026-10-24+TO+2026-12-07%5D%29&format=json&resultType=core&pageSize=500&cursorMark=AoIIP7YwrCg1NTY1Njc1OQ%3D%3D\", \"checked_at\": \"2026-12-07T09:50:08.992088+00:00\", \"attempts\": [{\"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\"}, {\"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\"}, {\"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\"}], \"status\": null, \"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\", \"final_url\": \"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22vitrectomy%22+OR+TITLE_ABS%3A%22scleral+buckling%22+OR+TITLE_ABS%3A%22pneumatic+retinopexy%22+OR+TITLE_ABS%3A%22macular+hole+surgery%22+OR+TITLE_ABS%3A%22epiretinal+membrane+peeling%22+OR+"
+    },
+    {
+      "source": "PubMed-status",
+      "reason": "来源复核未完成"
+    },
+    {
+      "source": "Primary-links",
+      "reason": "主链接存在访问受限或因同源连续失败而延期的条目；保留上次内容及证据"
+    },
+    {
+      "source": "deployment",
+      "reason": "Workflow step failure"
+    },
+    {
+      "source": "verification",
+      "reason": "Workflow step skipped"
+    },
+    {
+      "source": "pin",
+      "reason": "Workflow step skipped"
+    }
+  ],
+  "last_counts": {
+    "added": 18,
+    "staged": 273,
+    "records": 2355
+  }
 }

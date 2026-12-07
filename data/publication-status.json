@@ -1,7 +1,7 @@
 {
   "domain_id": "ophthalmic-surgery",
   "deployed": true,
-  "verified_at": "2026-11-30T10:03:55.090042+00:00",
+  "verified_at": "2026-12-07T09:59:22.277909+00:00",
   "data_version": "6eb84da66922ee70f00b7008934f70e9c6df6ae403970d122025c41cd9bba4d7",
   "file_hashes": {
     "index.html": "99b37804653919d7e91c2d6693ce082f8cee36d26c39aa88957ba178a20ceddd",
@@ -10,14 +10,14 @@
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "https_url": "https://cindy151629.github.io/ophthalmic-surgery-library/",
-  "run_id": "46394408362",
-  "run_url": "https://github.com/Cindy151629/ophthalmic-surgery-library/actions/runs/46394408362",
+  "run_id": "47793775192",
+  "run_url": "https://github.com/Cindy151629/ophthalmic-surgery-library/actions/runs/47793775192",
   "event": "schedule",
-  "observed_scheduled_run": "2026-11-30T10:03:55.090042+00:00",
-  "rollback": false,
+  "observed_scheduled_run": "2026-12-07T09:59:22.277909+00:00",
+  "rollback": true,
   "schedule_active": true,
   "schedule_workflow_url": "https://github.com/Cindy151629/ophthalmic-surgery-library/blob/main/.github/workflows/weekly.yml",
-  "schedule_checked_at": "2026-11-30T10:03:55.303476+00:00",
+  "schedule_checked_at": "2026-12-07T09:59:22.619058+00:00",
   "schedule_check_scope": "GitHub Actions API 确认工作流 active；配置每周一 09:17 Asia/Shanghai。是否发生定时触发另看 observed_scheduled_run。",
-  "next_planned_run": "2026-12-07T09:17:00+08:00"
+  "next_planned_run": "2026-12-14T09:17:00+08:00"
 }
