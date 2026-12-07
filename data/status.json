@@ -1,5 +1,5 @@
 {
-  "last_attempt": "2026-11-30T09:51:16.207581+00:00",
+  "last_attempt": "2026-12-07T09:49:03.374461+00:00",
   "last_outcome": "partial",
   "deployed": true,
   "schedule_state": "远程周更已启用；未来定时触发另行记录",
@@ -307,22 +307,9 @@
   "last_local_run": "2026-11-30T10:03:39.624380+00:00",
   "schedule_description": "每周一09:17 · Asia/Shanghai；复用既有维护时段",
   "next_run": "2026-12-07T09:17:00+08:00",
-  "last_attempt_status": "partial",
-  "last_counts": {
-    "added": 188,
-    "staged": 1754,
-    "records": 2337
-  },
-  "last_errors": [
-    {
-      "source": "EuropePMC-RET",
-      "reason": "source request failed: {\"requested_url\": \"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22vitrectomy%22+OR+TITLE_ABS%3A%22scleral+buckling%22+OR+TITLE_ABS%3A%22pneumatic+retinopexy%22+OR+TITLE_ABS%3A%22macular+hole+surgery%22+OR+TITLE_ABS%3A%22epiretinal+membrane+peeling%22+OR+TITLE_ABS%3A%22submacular+hemorrhage%22+OR+TITLE_ABS%3A%22subretinal+delivery%22+OR+TITLE_ABS%3A%22silicone+oil+removal%22+OR+TITLE_ABS%3A%22proliferative+vitreoretinopathy%22%29%29+AND+%28FIRST_IDATE%3A%5B2026-10-24+TO+2026-11-30%5D+OR+UPDATE_DATE%3A%5B2026-10-24+TO+2026-11-30%5D%29&format=json&resultType=core&pageSize=500&cursorMark=AoIIP5rXDyg0NzMwODc5NQ%3D%3D\", \"checked_at\": \"2026-11-30T09:55:12.275117+00:00\", \"attempts\": [{\"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\"}, {\"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\"}, {\"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\"}], \"status\": null, \"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\", \"final_url\": \"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22vitrectomy%22+OR+TITLE_ABS%3A%22scleral+buckling%22+OR+TITLE_ABS%3A%22pneumatic+retinopexy%22+OR+TITLE_ABS%3A%22macular+hole+surgery%22+OR+TITLE_ABS%3A%22epiretinal+membrane+peeling%22+OR+"
-    },
-    {
-      "source": "Primary-links",
-      "reason": "主链接存在访问受限或因同源连续失败而延期的条目；保留上次内容及证据"
-    }
-  ],
+  "last_attempt_status": "running",
+  "last_counts": {},
+  "last_errors": [],
   "first_attempt": "2026-09-16T16:12:29.622474+00:00",
   "last_deploy": "2026-11-30T10:03:55.090042+00:00",
   "workflow_url": "https://github.com/Cindy151629/ophthalmic-surgery-library/actions/runs/46394408362",

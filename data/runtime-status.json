@@ -1,97 +1,20 @@
 {
   "domain_id": "ophthalmic-surgery",
   "schema_version": 1,
-  "status": "partial",
-  "started_at": "2026-11-30T09:51:09.303054+00:00",
-  "finished_at": "2026-11-30T10:04:00.609486+00:00",
+  "status": "running",
+  "started_at": "2026-12-07T09:49:03.374461+00:00",
+  "finished_at": null,
   "event": "schedule",
   "first_started_at": "2026-09-16T15:59:47.670583+00:00",
   "last_success": null,
   "run_scope": "update-and-publish",
-  "run_id": "46394408362",
-  "run_url": "https://github.com/Cindy151629/ophthalmic-surgery-library/actions/runs/46394408362",
-  "observed_scheduled_run": "2026-11-30T09:51:09.303054+00:00",
-  "steps": {
-    "started": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "start_saved": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "dependencies": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "recovery": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "update": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "publication_guard": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "tests": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "pages_config": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "upload": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "deployment": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "verification": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "pin": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "recovery_upload": {
-      "outcome": "skipped",
-      "conclusion": "skipped"
-    },
-    "rollback": {
-      "outcome": "skipped",
-      "conclusion": "skipped"
-    },
-    "rollback_check": {
-      "outcome": "skipped",
-      "conclusion": "skipped"
-    }
-  },
+  "run_id": "47793775192",
+  "run_url": "https://github.com/Cindy151629/ophthalmic-surgery-library/actions/runs/47793775192",
+  "observed_scheduled_run": "2026-12-07T09:49:03.374461+00:00",
+  "steps": {},
   "rollback": {
-    "available": true,
-    "status": "ready",
-    "commit": "83285cd76d50f982edde92bd80f8f5cf3ec466cb",
-    "data_version": "59d72df2c9e1d63e05b4a4be1a99682cdc903b003ae01e5ee54abb87b8c8ce58"
+    "status": "not_checked"
   },
-  "last_errors": [
-    {
-      "source": "EuropePMC-RET",
-      "reason": "source request failed: {\"requested_url\": \"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22vitrectomy%22+OR+TITLE_ABS%3A%22scleral+buckling%22+OR+TITLE_ABS%3A%22pneumatic+retinopexy%22+OR+TITLE_ABS%3A%22macular+hole+surgery%22+OR+TITLE_ABS%3A%22epiretinal+membrane+peeling%22+OR+TITLE_ABS%3A%22submacular+hemorrhage%22+OR+TITLE_ABS%3A%22subretinal+delivery%22+OR+TITLE_ABS%3A%22silicone+oil+removal%22+OR+TITLE_ABS%3A%22proliferative+vitreoretinopathy%22%29%29+AND+%28FIRST_IDATE%3A%5B2026-10-24+TO+2026-11-30%5D+OR+UPDATE_DATE%3A%5B2026-10-24+TO+2026-11-30%5D%29&format=json&resultType=core&pageSize=500&cursorMark=AoIIP5rXDyg0NzMwODc5NQ%3D%3D\", \"checked_at\": \"2026-11-30T09:55:12.275117+00:00\", \"attempts\": [{\"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\"}, {\"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\"}, {\"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\"}], \"status\": null, \"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=22)\", \"final_url\": \"https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%28TITLE_ABS%3A%22vitrectomy%22+OR+TITLE_ABS%3A%22scleral+buckling%22+OR+TITLE_ABS%3A%22pneumatic+retinopexy%22+OR+TITLE_ABS%3A%22macular+hole+surgery%22+OR+TITLE_ABS%3A%22epiretinal+membrane+peeling%22+OR+"
-    },
-    {
-      "source": "Primary-links",
-      "reason": "主链接存在访问受限或因同源连续失败而延期的条目；保留上次内容及证据"
-    }
-  ],
-  "last_counts": {
-    "added": 188,
-    "staged": 1754,
-    "records": 2337
-  }
+  "last_errors": [],
+  "last_counts": {}
 }
